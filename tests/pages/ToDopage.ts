@@ -11,6 +11,8 @@ export class TodoPage {
     readonly filterCompleted;
     readonly filterActive;
     readonly filterAll;
+
+
     constructor(page: Page) {
      this.page = page;
      this.input= page.getByTestId('text-input');
